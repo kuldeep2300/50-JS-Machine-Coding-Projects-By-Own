@@ -9,7 +9,7 @@ Goal: Build confidence with vanilla JS + UI basics.
 
 1. Counter App (increment, decrement, reset) ✅
 2. Digital Clock (live Date API) ✅
-3. Stopwatch / Timer (start, stop, reset)
+3. Stopwatch / Timer (start, stop, reset) ✅
 4. Form Validator (email, password strength)
 5. Accordion (expand/collapse sections)
 6. Tabs Component
