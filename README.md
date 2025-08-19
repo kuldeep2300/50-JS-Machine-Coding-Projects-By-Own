@@ -5,7 +5,7 @@
 ## 🟢 Easy (Foundational – Projects 1–15)
 
 **Focus:** DOM manipulation, events, and basic UI components.
-Goal: Build confidence with vanilla JS + UI basics.
+**Goal:** Build confidence with vanilla JS + UI basics.
 
 1. Counter App (increment, decrement, reset) ✅
 2. Digital Clock (live Date API) ✅
@@ -28,7 +28,7 @@ Goal: Build confidence with vanilla JS + UI basics.
 ## 🟡 Medium (Core Interview-Level – Projects 16–35)
 
 **Focus:** State management, `localStorage`, filtering, pagination, reusable UI components.
-Goal: Work on real-world UI problems that appear in interviews.
+**Goal:** Work on real-world UI problems that appear in interviews.
 
 16. To-Do List App (CRUD, mark complete)
 17. Notes App (CRUD, localStorage)
@@ -56,7 +56,7 @@ Goal: Work on real-world UI problems that appear in interviews.
 ## 🔵 Hard (Async + Machine Coding Round Heavy – Projects 36–50)
 
 **Focus:** `async/await`, APIs, performance, real-world machine coding tasks.
-Goal: Build advanced apps that mimic real machine coding round questions.
+**Goal:** Build advanced apps that mimic real machine coding round questions.
 
 36. Joke Generator App (fetch random jokes API, async/await)
 37. Quotes Generator with Copy/Share (fetch API)
